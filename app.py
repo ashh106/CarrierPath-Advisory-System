@@ -1,8 +1,9 @@
 import pandas as pd
 from sklearn.preprocessing import LabelEncoder
 import numpy as np
-data= pd.read_csv("D:\\AADARSH\\ML Project\\stud.csv")
-pd.set_option('display.max_columns',None)
+# data= pd.read_csv("D:\\vs\VScode\projects\Carrier-Path-Advisory-System\Carrier-Path-Advisory-System\stud.csv")
+data = pd.read_csv("D:/vs/VScode/projects/Carrier-Path-Advisory-System/Carrier-Path-Advisory-System/stud.csv")
+pd.set_option('display.max_columns',None) 
 pd.set_option('display.max_rows',None)
 data.head(6)
 data.info()

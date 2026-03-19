@@ -6,7 +6,9 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 import matplotlib.pyplot as plt
 
-DATA_PATH = "D:\\AADARSH\\ML Project\\stud.csv"
+# DATA_PATH = "D:\vs\VScode\projects\Carrier-Path-Advisory-System\Carrier-Path-Advisory-System\stud.csv"
+DATA_PATH = "D:/vs/VScode/projects/Carrier-Path-Advisory-System/Carrier-Path-Advisory-System/stud.csv"
+
 MODEL_PATH = "model.pkl"
 
 data = pd.read_csv(DATA_PATH)
